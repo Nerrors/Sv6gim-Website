@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title> Sv6gim Home Server </title>
+
+</head>
+<body>
+    <div class="card">
+
+        <div class="status-tag" id="status-tag" style="text-align: right;">Online & Active</div>
+                    <h1> Welcome to Sv6gim Home Server </h1>
+
+        <div id="live-clock" style="color: #94a3b8; margin: 10px 0; font-family: monospace; font-size: 1.1rem;"></div>    
+       
+<!-- <div class="search-container">
+    <input type="text" id="search-input" placeholder="Search Google or Server...">
+    <i class="fas fa-search"></i>
+</div>
+-->
+
+<div id="weather-container" style="margin: 15px 0; font-family: sans-serif; display: flex; align-items: center; justify-content: center; gap: 10px;">
+    <img id="weather-icon" src="" alt="Weather Icon" style="display: none; width: 50px;">
+    <div id="weather-info">
+        <span id="temperature" style="font-size: 1.5rem; font-weight: bold; color: #38bdf8;">--°C</span>
+        <div id="description" style="font-size: 0.8rem; color: #94a3b8; text-transform: capitalize;">Φόρτωση καιρού...</div>
+    </div>
+</div>
+
+        <div class="grid-container">
+            
+            <div class="category-column">
+                <h2 class="category-title">Server Services</h2>
+                <div class="links">
+                    <a href="https://sdr.sv6gim.com" class="link-btn link-btn-image"><i class="fa-solid fa-tower-broadcast"></i> OpenWebRX (SDR)</a>
+                    <a href="https://nextcloud.sv6gim.com" class="link-btn"><i class="fas fa-cloud"></i> Nextcloud</a>
+                    <a href="https://homeassistant.sv6gim.com" class="link-btn"><i class="fas fa-cloud"></i> Home Assistant</a>
+                    <a href="https://anchor.sv6gim.com" class="link-btn"><i class="fa-solid fa-tv"></i> Anchor</a>
+                    <a href="https://syncthing.sv6gim.com" class="link-btn"><i class="fa-solid fa-tv"></i> Syncthing</a>
+                    <a href="https://bentopdf.sv6gim.com" class="link-btn"><i class="fa-solid fa-tv"></i> BentoPDF</a>
+                </div>
+            </div>
+
+            <div class="category-column">
+                <h2 class="category-title">Management Services</h2>
+                <div class="links">
+                    <a href="https://portainer.sv6gim.com" class="link-btn"><i class="fas fa-chart-line"></i> Portainer</a>
+                    <a href="https://yacht.sv6gim.com/" class="link-btn"><i class="fa-brands fa-cloudflare"></i> Yacht</a>
+                    <a href="https://npn.sv6gim.com" class="link-btn"><i class="fas fa-chart-line"></i> Nginx Proxy Manager</a>
+                    <a href="https://www.cloudflare.com/" class="link-btn"><i class="fa-brands fa-cloudflare"></i> Cloudflare</a>
+                    <a href="https://uptimekuma.sv6gim.com/" class="link-btn"><i class="fa-brands fa-cloudflare"></i> Uptime Kuma</a>
+                    <a href="http://192.168.1.1/" class="link-btn"><i class="fa-brands fa-cloudflare"></i> Router</a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
